@@ -1,5 +1,8 @@
 # DO_NEXT.md
 
+- Verify the next AMD64 publication at its immutable commit tag and record its
+  digest in the Scaleway rollout. The Node index comes from the Google mirror.
+
 - Keep production-image scanning and the three-day admission checks in the
   publication path. OS advisories without an available fix remain visible;
   refresh the signed snapshot and exact image pin when an eligible vendor fix

@@ -1,7 +1,6 @@
-# Node comes from the Amazon ECR Public copy of Docker's official images,
-# pinned to the same index digest Docker Hub serves: Docker Hub limits
-# anonymous pulls per address, and the shared CI runners exhaust it.
-FROM public.ecr.aws/docker/library/node:26.13.1-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS base
+# Google's Docker Hub mirror serves the official Node index at this digest.
+# ECR Public rate-limited the release runner while it fetched the index.
+FROM mirror.gcr.io/library/node:26.13.1-trixie-slim@sha256:abe7e5a82b61a8ef67b315b85497c9e65173387ccf2f4a029248184b8e020be5 AS base
 
 # Freeze signed OS packages beyond the repository's three-day admission window.
 # The archive signatures authenticate packages even during HTTP CA bootstrap.

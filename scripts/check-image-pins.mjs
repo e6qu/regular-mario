@@ -1,9 +1,9 @@
 // Fail when a pinned container image is behind what Docker Hub serves for it.
 //
 // Every image this repository pulls is a copy of a Docker Hub image, pinned by
-// tag and digest: public.ecr.aws/docker/library/<name> for official images and
-// mirror.gcr.io/<repository> for the rest, because Docker Hub limits anonymous
-// pulls. A digest that never moves rots, so each pin is compared with Docker Hub:
+// tag and digest via public.ecr.aws/docker/library/<name> or
+// mirror.gcr.io/<repository>. Docker Hub limits anonymous pulls. The check
+// compares each pin with Docker Hub:
 //
 //   ok     the pin is the digest Docker Hub serves for its tag, and the mirror
 //          serves that digest too

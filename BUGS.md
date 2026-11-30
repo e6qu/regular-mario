@@ -1,5 +1,11 @@
 # BUGS.md
 
+### ECR Public rate-limited the release build
+
+The AMD64 publication received HTTP 429 on the pinned Node index. The
+Dockerfile now uses the Google mirror with the same verified index digest.
+[Failed publication job](https://github.com/e6qu/regular-mario/actions/runs/46466843161/job/142059088727)
+
 ### Production image retained vulnerable package tools and OS packages
 
 The deployed container scan found fixable apt, PAM, and Perl advisories plus
