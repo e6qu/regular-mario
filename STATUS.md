@@ -2,6 +2,10 @@
 
 ## Current State
 
+**Release publication.** The Node 26.13.1 build uses the Google mirror at the
+verified official index digest. The previous publication failed when ECR Public
+rate-limited the Node pull. The next merge will trigger a fresh image build.
+
 **Production container security.** The image recipe uses pinned Node 26.13.1 on
 Debian 13, signed three-day-old OS snapshots, production dependencies only, and
 no runtime package managers. The PR image gate builds, boots, and scans the

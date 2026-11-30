@@ -5,6 +5,12 @@ entries collapsed. Content boundary held throughout: no ROM bytes, copyrighted
 sprites/audio/maps, patches, extraction outputs, or reference captures ever
 committed — only numeric metadata, code, docs, and scripts.
 
+## 2026-11-30 — Restore the release image pull
+
+- Verified the official Node index digest at the Google mirror after the
+  AMD64 release build was rate-limited by ECR Public. Updated the Dockerfile to
+  pull that mirror and kept the Node version, digest, and signed OS snapshot.
+
 ## 2026-11-27 — Production image security and dependency admission
 
 - Moved the exact Node runtime pin to Debian 13 and applied signed, age-eligible
